@@ -1,0 +1,5 @@
+models/
+tts_output/
+recordings/
+__pycache__/
+.local/

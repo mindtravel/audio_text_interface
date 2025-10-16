@@ -1,0 +1,16 @@
+# 音频处理核心库
+sounddevice==0.5.2
+numpy>=1.24.0
+scipy>=1.11.0
+
+# 语音识别 - Vosk (唤醒词检测和备用ASR)
+vosk>=0.3.45
+
+# 语音识别 - Whisper (主要ASR)
+openai-whisper
+
+# 文字转语音 - pyttsx3 (离线TTS)
+pyttsx3>=2.90
+
+colorama>=0.4.6  
+gtts
